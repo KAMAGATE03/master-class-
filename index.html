@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Master Class: JavaScript DOM</h1>
+
+    </header>
+    <section>
+        <h2>C'est quoi le JavaScript DOM</h2>
+        <p>JavaScript DOM( Document Object Model ) est une interface de programation qui permet da jvascript de
+            manupiler le contenue , la structure et le style d'une page web en temps réel.
+            Grace au DOM , les développeurs peuvent créer des expériences web interactives et dynamiques en modifiant le
+            contenu d'une page sans avoir besoin de la recharger.
+        </p>
+    </section>
+    <section>
+        <h2>Sélection des éléments</h2>
+        <p>Avant toute manipulation, il faut sélectionner un élément.</p>
+        <p>
+        <ul>
+            <li> document.getElementById("id"): Sélectionne un élément par son ID.</li>
+            <li>document.querySelector(".classe"): Sélectionne le premier élément qui correspond à un sélecteur CSS.
+            </li>
+            <li>document.querySelectorAll("p"): Sélectionne tous les éléments qui correspondent à un sélecteur CSS et
+                retourne une NodeList.</li>
+        </ul>
+
+        </p>
+        <div id="box">Démonstration de getElementById</div>
+        <p id="msg">Clique sur le bouton</p>
+        <button id="btn">Cliquer</button>
+    </section>
+    <section>
+        <h2>Modifier le HTML</h2>
+        <p>On peut modifier le contenu HTML d'un élément en utilisant:
+        <ul>
+            <li>element.innerHTML = "Nouveau texte";</li>
+            <li>element.textContent = "Texte simple";</li>
+        </ul>
+        <p>innerHTML interprète le HTML. textContent affiche du texte brut.</p>
+        </p>
+    </section>
+    <section>
+        <h2>Modifier le style CSS</h2>
+        <p>On peut modifier le style CSS d'un élément en utilisant la propriété style.
+        <ul>
+            <li>element.style.color = "red";</li>
+            <li>element.style.backgroundColor = "blue";</li>
+        </ul>
+        </p>
+        <button id="button">Clique ici</button>
+
+
+    </section>
+    <section>
+        <h2>Validation de formulaire</h2>
+        <p>On peut valider les données d'un formulaire avant de les envoyer au serveur en utilisant JavaScript. Par
+            exemple, on peut vérifier si un champ de texte est vide ou si une adresse e-mail est valide.</p>
+        <p>
+            if(input.value === ""){
+            alert("Champ obligatoire");
+            }
+        </p>
+        <form onsubmit="return verifierFormulaire()">
+            Nom : <input type="text" id="nom"><br><br>
+            Email : <input type="text" id="email"><br><br>
+            <button type="submit">Envoyer</button>
+        </form>
+
+
+    </section>
+    <section>
+        <h2>Animations DOM</h2>
+        <p>Les animations DOM modifient les styles dans le temps.</p>
+        <p>
+            setInterval(()=>{
+            box.style.left = "100px";
+            },1000);
+        </p>
+        <div id="box2" style="width:150px;height:150px;background:gray;"></div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
+<section>
+    <h2>Événements JavaScript</h2>
+    <p>Un événement est une action utilisateur détectée par JavaScript.
+    <ul>
+        <li>click: Se produit lorsqu'un élément est cliqué.</li>
+        <li>mouseover: Se produit lorsque la souris survole un élément.</li>
+        <li>keydown: Se produit lorsqu'une touche du clavier est enfoncée.</li>
+    </ul>
+    </p>
+</section>
+<section>
+    <h2>Gestion des événements</h2>
+    <p>On peut gérer les événements en utilisant la méthode addEventListener.</p>
+    <p>
+        element.addEventListener("click", function(){
+        alert("Element cliqué");
+        });
+    </p>
+</section>
+<script src="script.js"></script>
+<footer>
+    Projet du groupe D
+</footer>
+</body>
+
+</html>

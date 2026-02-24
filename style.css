@@ -1,0 +1,43 @@
+tyle.css:body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    
+}
+
+header {
+    background-color: #67a9efd5;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+section h2 {
+    color: rgb(87, 87, 245);
+    border-bottom: 2px solid #bc5ee4;
+    padding-bottom: 5px;
+    text-align: center;
+}
+section button {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 25px;
+    background-color: #654321;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(168, 48, 205, 0.8);
+    color: white;
+}
